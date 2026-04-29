@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Voos</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        h1 {
+            color: cyan;
+            font-family: 'Courier New', monospace;
+            font-size: 36px;
+        }
+
+        input {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1> Registro de Voo</h1>
+
+    <input type="text" id="codigo" placeholder="Código do voo"><br>
+    <input type="text" id="origem" placeholder="Origem"><br>
+    <input type="text" id="destino" placeholder="Destino"><br>
+
+    <button id="btnRegistrar">Registrar Voo</button>
+
+    <p id="avisoSistema"></p>
+
+    <script type="module" src="painel.js"></script>
+</body>
+</html>
